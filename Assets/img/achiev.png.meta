@@ -1,0 +1,928 @@
+fileFormatVersion: 2
+guid: c8d8fd83c62fc26418c33631a87befda
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 906484995703722234
+    second: achiev_0
+  - first:
+      213: -2808127680996046694
+    second: achiev_1
+  - first:
+      213: 9188006045644631748
+    second: achiev_2
+  - first:
+      213: -8384006884318831749
+    second: achiev_3
+  - first:
+      213: 5214437704306947983
+    second: achiev_4
+  - first:
+      213: 6190547143690858701
+    second: achiev_5
+  - first:
+      213: -4397388271433564868
+    second: achiev_6
+  - first:
+      213: 4155214217305715747
+    second: achiev_7
+  - first:
+      213: 4398530185038431020
+    second: achiev_8
+  - first:
+      213: -5204586020076901623
+    second: achiev_9
+  - first:
+      213: -7752950511424276017
+    second: achiev_10
+  - first:
+      213: -5670572369260972502
+    second: achiev_11
+  - first:
+      213: -1219065389220428962
+    second: achiev_12
+  - first:
+      213: -2621627606181462171
+    second: achiev_13
+  - first:
+      213: -8633800825499082378
+    second: achiev_14
+  - first:
+      213: 1226251580793891721
+    second: achiev_15
+  - first:
+      213: 5530087081982999281
+    second: achiev_16
+  - first:
+      213: 2583191981983457780
+    second: achiev_17
+  - first:
+      213: 2051168242685000127
+    second: achiev_18
+  - first:
+      213: 5769074256510540228
+    second: achiev_19
+  - first:
+      213: -677725030781619061
+    second: achiev_20
+  - first:
+      213: -962721688613594826
+    second: achiev_21
+  - first:
+      213: 3769208376759757410
+    second: achiev_22
+  - first:
+      213: 6094412593197551196
+    second: achiev_23
+  - first:
+      213: -5916822001008517521
+    second: achiev_24
+  - first:
+      213: 6224118453044610308
+    second: achiev_25
+  - first:
+      213: -8731626683398547962
+    second: achiev_26
+  - first:
+      213: 3035949027755220683
+    second: achiev_27
+  - first:
+      213: -3476643783212593676
+    second: achiev_28
+  - first:
+      213: 5093826735447357033
+    second: achiev_29
+  - first:
+      213: -5476437305701985188
+    second: achiev_30
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: achiev_0
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 444
+        width: 48
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af054230d4b749c00800000000000000
+      internalID: 906484995703722234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_1
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 444
+        width: 40
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a980a4290c68709d0800000000000000
+      internalID: -2808127680996046694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 444
+        width: 63
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce2ac081da528f70800000000000000
+      internalID: 9188006045644631748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_3
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 444
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7b1fb9b82606ab80800000000000000
+      internalID: -8384006884318831749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_4
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 444
+        width: 63
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f877e9cf6776d5840800000000000000
+      internalID: 5214437704306947983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_5
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 426
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc0b00904dd39e550800000000000000
+      internalID: 6190547143690858701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_6
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 426
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3dbbbd5aa659f2c0800000000000000
+      internalID: -4397388271433564868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_7
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 426
+        width: 50
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324f82cb0594aa930800000000000000
+      internalID: 4155214217305715747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_8
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 359
+        width: 75
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c238c0d16e7ba0d30800000000000000
+      internalID: 4398530185038431020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_9
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 325
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90b2a5ef69895c7b0800000000000000
+      internalID: -5204586020076901623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_10
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 326
+        width: 47
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc97f55369cf76490800000000000000
+      internalID: -7752950511424276017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_11
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 326
+        width: 48
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a26fd0169741e41b0800000000000000
+      internalID: -5670572369260972502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_12
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 306
+        width: 57
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e530b85cc72051fe0800000000000000
+      internalID: -1219065389220428962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_13
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 306
+        width: 58
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56f3238059b1e9bd0800000000000000
+      internalID: -2621627606181462171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_14
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 299
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67127ae94e39e2880800000000000000
+      internalID: -8633800825499082378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_15
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 299
+        width: 49
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98b2b76d055840110800000000000000
+      internalID: 1226251580793891721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_16
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 299
+        width: 60
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fab292c6e0debc40800000000000000
+      internalID: 5530087081982999281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_17
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 170
+        width: 58
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f1e2c8db6759d320800000000000000
+      internalID: 2583191981983457780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_18
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 169
+        width: 82
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb93dcf26a6377c10800000000000000
+      internalID: 2051168242685000127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_19
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 167
+        width: 71
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c9592e687edf0050800000000000000
+      internalID: 5769074256510540228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_20
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 167
+        width: 62
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84fedcdcac3896f0800000000000000
+      internalID: -677725030781619061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_21
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 167
+        width: 87
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6395f9499b9b3a2f0800000000000000
+      internalID: -962721688613594826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_22
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 167
+        width: 64
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a213d6c0bee4430800000000000000
+      internalID: 3769208376759757410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_23
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 187
+        width: 85
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5e0534c6f3b39450800000000000000
+      internalID: 6094412593197551196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_24
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 56
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6edbae1db933eda0800000000000000
+      internalID: -5916822001008517521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_25
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 56
+        width: 85
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4058da991c2806650800000000000000
+      internalID: 6224118453044610308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_26
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 55
+        width: 87
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60615b82bc703d680800000000000000
+      internalID: -8731626683398547962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_27
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 38
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bceda8b3e8bd12a20800000000000000
+      internalID: 3035949027755220683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_28
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 34
+        width: 76
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fd0b0336ea70cfc0800000000000000
+      internalID: -3476643783212593676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_29
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 35
+        width: 73
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9663ab97d68e0b640800000000000000
+      internalID: 5093826735447357033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: achiev_30
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 49
+        width: 83
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c549fee2949cff3b0800000000000000
+      internalID: -5476437305701985188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      achiev_0: 906484995703722234
+      achiev_1: -2808127680996046694
+      achiev_10: -7752950511424276017
+      achiev_11: -5670572369260972502
+      achiev_12: -1219065389220428962
+      achiev_13: -2621627606181462171
+      achiev_14: -8633800825499082378
+      achiev_15: 1226251580793891721
+      achiev_16: 5530087081982999281
+      achiev_17: 2583191981983457780
+      achiev_18: 2051168242685000127
+      achiev_19: 5769074256510540228
+      achiev_2: 9188006045644631748
+      achiev_20: -677725030781619061
+      achiev_21: -962721688613594826
+      achiev_22: 3769208376759757410
+      achiev_23: 6094412593197551196
+      achiev_24: -5916822001008517521
+      achiev_25: 6224118453044610308
+      achiev_26: -8731626683398547962
+      achiev_27: 3035949027755220683
+      achiev_28: -3476643783212593676
+      achiev_29: 5093826735447357033
+      achiev_3: -8384006884318831749
+      achiev_30: -5476437305701985188
+      achiev_4: 5214437704306947983
+      achiev_5: 6190547143690858701
+      achiev_6: -4397388271433564868
+      achiev_7: 4155214217305715747
+      achiev_8: 4398530185038431020
+      achiev_9: -5204586020076901623
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
