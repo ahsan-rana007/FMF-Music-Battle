@@ -1,5 +1,7 @@
 # FMF Music Battle
 
+▶️ **[Play the WebGL demo](https://ahsan-rana007.github.io/FMF-Music-Battle/)**
+
 A rhythm-flavored arena battle game built in Unity, set on a disco dance floor. Time your arrow actions against an AI enemy, race the level timer, and earn coins to unlock character skins.
 
 ## Gameplay / Features
